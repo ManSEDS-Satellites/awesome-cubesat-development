@@ -19,6 +19,8 @@ Please open an issue if you would like something to be added.
 
 - [SatLib](https://github.com/manweichan/SatLib) - SatLib is a python library for constellation based calculations based on Poliastro. Fundamental functionality such as propagating constellations, determining constellation access to ground stations, and determining when satellites in the constellation have windows of opportunity to perform inter-satellite links are included in the library.
 
+- [cubesat-thermal-degradation](https://github.com/AlvarLegaz/cubesat-thermal-degradation) - Thermal digital twin of a 1U CubeSat (1KUNS-PF) calibrated with public flight telemetry to monitor surface degradation; Python code and browser simulator.
+
 ## On-board computer (OBC)
 
 - [PyCubed](https://github.com/pycubed/hardware) - PyCubed is an open-source, radiation-tested CubeSat avionics platform that integrates power, computing, communication, and attitude determination and control functionality into a single low-cost PC104-compatible module programmable entirely in Python.
